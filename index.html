@@ -193,7 +193,7 @@ const render=()=>{
   raf=(tc==null&&t>=END&&btn.classList.contains('on')&&ptr>=cells.length&&false)?0:requestAnimationFrame(render);
 };
 // dilek kaydı: Supabase (SB_URL ve SB_KEY doluysa) ve Claude'un db'si (erişim varsa)
-const SB_URL='',SB_KEY='';
+const SB_URL='https://hjkwlejhkdsqeoybmuru.supabase.co',SB_KEY='sb_publishable_zcovCfpFt26r1XkTHix7Cg_2SuvAXl9';
 const $=id=>document.getElementById(id),choice=$('choice'),box=$('box'),txt=$('wishtxt');
 const showBlow=()=>setTimeout(()=>btn.classList.add('on'),RM?0:1200);
 const saveDb=async s=>{try{const [db,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(db&&u)await db.doc('wishes/'+await u.id()).set({wish:s,at:Date.now()})}catch(e){}};
